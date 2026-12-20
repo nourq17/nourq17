@@ -13,13 +13,14 @@ I enjoy working on projects that combine software development, problem-solving, 
 - **Databases:** Oracle SQL, SQLite, Relational Database Design
 - **Design:** Figma, UI/UX, UML
 
+
 ## Selected Projects
 
 | Project | Description | Technologies |
 |---|---|---|
-| Pokédex | Full-stack database application with 21 relational tables | Python, Flask, Oracle SQL |
-| VOX Cinemas Reimagined | Desktop and mobile cinema booking interface design | Figma, UI/UX |
-| Snake Game | Text-based game with movement and collision detection | 8086 Assembly |
+| [Pokédex](https://github.com/nourq17/pokedex-fullstack) | Full-stack application with a 21-table relational database, REST APIs and CRUD operations | Python, Flask, Oracle SQL, JavaScript |
+| [VOX Cinemas Reimagined](https://github.com/nourq17/vox-cinemas-reimagined) | Interactive desktop and mobile cinema booking prototypes | Figma, UI/UX |
+| [Snake Game](https://github.com/nourq17/snake-game-8086) | Text-based game featuring movement, collision detection and score tracking | 8086 Assembly |
 
 ## Current Projects & Learning
 
